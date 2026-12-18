@@ -31,8 +31,6 @@ Human errors contribute significantly to production incidents, affecting operati
 
 ---
 
----
-
 # ✅ Summary of Fixes
 
 | System | Issue | Technique |
