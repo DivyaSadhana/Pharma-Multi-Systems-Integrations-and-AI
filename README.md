@@ -7,7 +7,6 @@ Human errors contribute significantly to production incidents, affecting operati
 <img width="1907" height="1080" alt="image" src="https://github.com/user-attachments/assets/edfebce2-02e0-49e8-9466-3765430911e9" />
 
 --------
-# 🧹 Strategies to Fix Data Quality Issues found with 'Synthetic Raw Dataset'
 
 # Pharma Multi-System Integration: ERP · LIMS · MES · Historian · QMS
 
@@ -57,8 +56,7 @@ Human errors contribute significantly to production incidents, affecting operati
 | QMS | Closed without a close date | Detect with `SELECT` |
 
 ---
-
-# Fixes implemented with Each Data Source System:- 
+# 🧹 Strategies to Fix Data Quality Issues found with 'Synthetic Raw Dataset'from each Data Source System:- 
 
 ---
 
