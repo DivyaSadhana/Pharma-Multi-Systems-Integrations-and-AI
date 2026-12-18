@@ -1,5 +1,5 @@
 # <img width="41" height="35" alt="image" src="https://github.com/user-attachments/assets/25712eb8-53d8-44dd-9494-88ae69608835" /> Business Problem: 
-The US FDA continues to identify serious data integrity issues in Indian pharmaceutical manufacturing facilities. During inspections, inspectors found discarded documents related to key manufacturing processes, highlighting compliance concerns. To ensure safe medicines, drugmakers are urged to scrutinize their supply chains and monitor suppliers effectively. Additionally, human errors contributed significantly to production incidents, affecting operations and batch release timelines.
+Human errors contributed significantly to production incidents, affecting operations and batch release timelines of Pharma Production.
 
 -------
 
