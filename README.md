@@ -48,6 +48,7 @@ Human errors contribute significantly to production incidents, affecting operati
 | QMS | Closed without a close date | Detect with `SELECT` |
 
 ---
+
 # 🧹 Strategies to Fix Data Quality Issues with 'Synthetic Raw Dataset' generated from each Data Source System:- 
 > Data-cleaning playbook for the synthetic pharma manufacturing dataset, written as **Databricks SQL** against the `system_integration` schema. Each section lists the issue, the logic behind the fix, and the query.
 ---
