@@ -82,3 +82,15 @@ UPDATE system_integration.lims
 SET test_date = TRY_CAST(TRIM(test_date) AS DATE)
 WHERE test_date IS NOT NULL AND TRIM(test_date) != '';
 
+4. MES:-
+i. Convert Operator_ID to uppercase to fix data forat issue.
+UPDATE system_integration.mes
+SET operator_id = upper(operator_id) where operator_id is not null
+
+ii. Fetch if rework_flag is listed as 'No' when step_status is 'Fail'. Modify the value.
+select * from system_integration.mes where step_status = 'Fail' and rework_flag = 'N'
+update system_integration.mes 
+set rework_flag = 'Y'
+where step_status = 'Fail' and rework_flag = 'N'
+
+
