@@ -1,0 +1,9 @@
+1. ERP Dataset:
+i. Identify the Null values of 'Product_Name'. Identify the the combination of 'Product_Code' and 'Product_Name' associated with each missing values of the 'Product_Name'. 
+Then replace all the null values of the 'Product_Name' with the existent 'Product_Name' associated with its unique 'Product_Code'.
+
+ii. Fix inconsistent Date formats and extra space of the column 'Manufacture_Date'.
+
+iii. Fix inconsistent data format of 'Disposition' where Status is 'Released'.
+
+iv. Identify 'Mode' for 'Manufacture_Date' based on 'Product_Code'. Then replace the null values of 'Manufacture_Date' with its mode value based on the date on which the ''Product_Code' was manufactured. 
