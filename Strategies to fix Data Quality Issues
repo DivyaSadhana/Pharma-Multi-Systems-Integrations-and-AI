@@ -41,3 +41,38 @@ SET manufacture_date =
 WHERE (manufacture_date IS NULL OR TRIM(manufacture_date) = '')
   AND product_code IN ('PRD-101','PRD-102','PRD-103','PRD-104','PRD-105','PRD-106','PRD-107','PRD-108');
 
+2. Historian_Sensor:- 
+
+i. Convert all rows into uppercase to fix data format issue with Equipment_ID.
+UPDATE test.system_integration.historian_sensor_readings
+SET equipment_id = UPPER(equipment_id)
+WHERE equipment_id IS NOT NULL;
+
+ii. Remove extra space under timestamp.
+UPDATE test.system_integration.historian_sensor_readings
+SET timestamp = TRY_CAST(TRIM(timestamp) AS DATE)
+WHERE timestamp IS NOT NULL AND TRIM(timestamp) != '';
+
+iii. Find null values of sensor_value.Fetch the average of sensor_value for each sensor_name. Replace null value with average value.
+select sensor_name from test.system_integration.historian_sensor_readings where sensor_value is null
+select avg(sensor_value) from test.system_integration.historian_sensor_readings where sensor_name = 'Line Vibration'
+
+UPDATE test.system_integration.historian_sensor_readings
+SET sensor_value =
+  CASE
+    WHEN sensor_name = 'Mixer Speed' THEN 200.77632124352331601036
+    WHEN sensor_name = 'Room Humidity' THEN 70.56047846889952148804
+    WHEN sensor_name = 'Process Pressure' THEN 2.51100000000000003053
+    WHEN sensor_name = 'Reactor Temperature' THEN 24.99053658536585365854
+    WHEN sensor_name = 'Line Vibration' THEN 3.67613259668508287072
+    ELSE sensor_value
+  END
+WHERE sensor_value IS NULL
+  AND sensor_name IN (
+    'Mixer Speed',
+    'Room Humidity',
+    'Process Pressure',
+    'Reactor Temperature',
+    'Line Vibration'
+  );
+
