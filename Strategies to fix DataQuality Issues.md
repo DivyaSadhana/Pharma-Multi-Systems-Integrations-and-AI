@@ -1,12 +1,12 @@
 # 🧹 Strategies to Fix Data Quality Issues
 
-### Pharma Multi-System Integration: ERP · LIMS · MES · Historian · QMS
+# Pharma Multi-System Integration: ERP · LIMS · MES · Historian · QMS
 
 > Data-cleaning playbook for the synthetic pharma manufacturing dataset, written as **Databricks SQL** against the `system_integration` schema. Each section lists the issue, the logic behind the fix, and the query.
 
 ---
 
-## 📑 Contents
+# 📑 Contents
 
 | # | Source System | Tables Covered |
 |:-:|---|---|
@@ -16,7 +16,7 @@
 | 4 | [MES](#4-mes) | `mes` |
 | 5 | [QMS Deviation](#5-qms-deviation) | `qms_devation` |
 
-### Issue Types at a Glance
+# Issue Types at a Glance
 
 | Icon | Issue Type | Typical Fix |
 |:-:|---|---|
@@ -29,7 +29,7 @@
 
 ---
 
-## ✅ Summary of Fixes
+# ✅ Summary of Fixes
 
 | System | Issue | Technique |
 |---|---|---|
