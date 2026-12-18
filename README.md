@@ -8,8 +8,6 @@ Human errors contribute significantly to production incidents, affecting operati
 
 # <img width="32" height="27" alt="image" src="https://github.com/user-attachments/assets/2af76eca-8dbb-46ee-a0c4-ac96b4b03cef" /> Pharma Multi-System Integration: ERP · LIMS · MES · Historian · QMS
 
----
-
 # 📑 Contents
 
 | # | Source System | Tables Covered |
