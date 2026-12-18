@@ -16,6 +16,7 @@ WHERE (product_name IS NULL OR TRIM(product_name) = '')
   AND product_code IN (
     'PRD-101', 'PRD-104', 'PRD-106', 'PRD-107', 'PRD-108', 'PRD-102'
   );
+
 ii. Fix inconsistent Date formats and extra space of the column 'Manufacture_Date'.
 UPDATE test.system_integration.erp_data SET manufacture_date = TRY_CAST(TRIM(manufacture_date) AS DATE) WHERE manufacture_date IS NOT NULL AND TRIM(manufacture_date) != '';
 
