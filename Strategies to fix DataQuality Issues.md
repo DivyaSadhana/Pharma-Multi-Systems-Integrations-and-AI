@@ -49,6 +49,10 @@
 
 ---
 
+### Fixes implemented with Each Data Source System:- 
+
+---
+
 ## 1. ERP Dataset
 
 **Table:** `test.system_integration.erp_data`
@@ -300,26 +304,6 @@ WHERE status = 'CLOSED' AND closed_date IS NULL;
 > [!NOTE]
 > Run 5.2 before 5.4, because the filter `status = 'CLOSED'` expects the uppercase value.
 
----
 
-## ✅ Summary of Fixes
-
-| System | Issue | Technique |
-|---|---|---|
-| ERP | Null `product_name` | Lookup by `product_code` |
-| ERP | Mixed date formats, extra spaces | `TRIM` + `TRY_CAST` to `DATE` |
-| ERP | Inconsistent `released` casing | Direct label correction |
-| ERP | Null `manufacture_date` | Mode imputation per product |
-| Historian | Mixed-case `equipment_id` | `UPPER()` |
-| Historian | Extra spaces in `timestamp` | `TRIM` + `TRY_CAST` |
-| Historian | Null `sensor_value` | Mean imputation per sensor |
-| LIMS | Mixed date formats | `TRIM` + `TRY_CAST` |
-| MES | Mixed-case `operator_id` | `UPPER()` |
-| MES | `Fail` step with no rework | Rule-based `UPDATE` |
-| QMS | Mixed-case `deviation_type`, `status` | `UPPER()` |
-| QMS | Opened after closed | Detect with `SELECT` |
-| QMS | Closed without a close date | Detect with `SELECT` |
-
----
 
 <sub>📂 Part of the **Pharma-Multi-Systems-Integrations-and-AI** project · Synthetic data for learning and demonstration only.</sub>
