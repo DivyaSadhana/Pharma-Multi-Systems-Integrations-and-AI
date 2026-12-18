@@ -2,9 +2,41 @@
 
 i. Identify the Null values of 'Product_Name'. Identify the the combination of 'Product_Code' and 'Product_Name' associated with each missing values of the 'Product_Name'. 
 Then replace all the null values of the 'Product_Name' with the existent 'Product_Name' associated with its unique 'Product_Code'.
-
+UPDATE test.system_integration.erp_data
+SET product_name = CASE
+    WHEN product_code = 'PRD-101' THEN 'Amoxicillin 500mg Tablet'
+    WHEN product_code = 'PRD-104' THEN 'Paracetamol 650mg Tablet'
+    WHEN product_code = 'PRD-106' THEN 'Ibuprofen 400mg Tablet'
+    WHEN product_code = 'PRD-107' THEN 'Cetirizine 10mg Tablet'
+    WHEN product_code = 'PRD-108' THEN 'Azithromycin 250mg Tablet'
+    WHEN product_code = 'PRD-102' THEN 'Metformin 850mg Tablet'
+    ELSE product_name
+  END
+WHERE (product_name IS NULL OR TRIM(product_name) = '')
+  AND product_code IN (
+    'PRD-101', 'PRD-104', 'PRD-106', 'PRD-107', 'PRD-108', 'PRD-102'
+  );
 ii. Fix inconsistent Date formats and extra space of the column 'Manufacture_Date'.
+UPDATE test.system_integration.erp_data SET manufacture_date = TRY_CAST(TRIM(manufacture_date) AS DATE) WHERE manufacture_date IS NOT NULL AND TRIM(manufacture_date) != '';
 
-iii. Fix inconsistent data format of 'Disposition' where Status is 'Released'.
+iii. Fix inconsistent data format of 'Final_Disposition' where Status is 'Released'.
+UPDATE test.system_integration.erp_data SET final_disposition = 'Released' where final_disposition = 'released'
 
 iv. Identify 'Mode' for 'Manufacture_Date' based on 'Product_Code'. Then replace the null values of 'Manufacture_Date' with its mode value based on the date on which the ''Product_Code' was manufactured. 
+select mode(manufacture_date) from system_integration.erp_data where product_code = 'PRD-108'
+UPDATE test.system_integration.erp_data
+SET manufacture_date =
+  CASE
+    WHEN product_code = 'PRD-101' THEN '2024-01-28'
+    WHEN product_code = 'PRD-102' THEN '2025-04-05'
+    WHEN product_code = 'PRD-103' THEN '2025-09-02'
+    WHEN product_code = 'PRD-104' THEN '2024-06-01'
+    WHEN product_code = 'PRD-105' THEN '2024-08-04'
+    WHEN product_code = 'PRD-106' THEN '2025-02-09'
+    WHEN product_code = 'PRD-107' THEN '2024-05-14'
+    WHEN product_code = 'PRD-108' THEN '2025-08-21'
+    ELSE manufacture_date
+  END
+WHERE (manufacture_date IS NULL OR TRIM(manufacture_date) = '')
+  AND product_code IN ('PRD-101','PRD-102','PRD-103','PRD-104','PRD-105','PRD-106','PRD-107','PRD-108');
+
