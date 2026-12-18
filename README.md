@@ -3,7 +3,6 @@ Human errors contribute significantly to production incidents, affecting operati
 
 -------
 ###  <img width="29" height="31" alt="image" src="https://github.com/user-attachments/assets/73ca4ee4-616a-4d19-b184-c555f41bab0f" /> Architectural Solution to the Business Problem:-
-
 <img width="1907" height="1080" alt="image" src="https://github.com/user-attachments/assets/edfebce2-02e0-49e8-9466-3765430911e9" />
 --------
 
