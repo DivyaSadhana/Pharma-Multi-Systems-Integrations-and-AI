@@ -1,6 +1,7 @@
 -------
 
-# Prototype to solve the Business Problem <img width="54" height="57" alt="image" src="https://github.com/user-attachments/assets/0429defb-4789-41c0-80c6-177366d99603" />
+<img width="39" height="42" alt="image" src="https://github.com/user-attachments/assets/ba7f782e-1d8d-4579-89bd-832972b880b7" />
+# Prototype to solve the Business Problem 
 
 <img width="1907" height="1080" alt="image" src="https://github.com/user-attachments/assets/edfebce2-02e0-49e8-9466-3765430911e9" />
 
