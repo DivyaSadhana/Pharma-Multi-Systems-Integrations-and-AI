@@ -27,6 +27,28 @@
 
 ---
 
+---
+
+## ✅ Summary of Fixes
+
+| System | Issue | Technique |
+|---|---|---|
+| ERP | Null `product_name` | Lookup by `product_code` |
+| ERP | Mixed date formats, extra spaces | `TRIM` + `TRY_CAST` to `DATE` |
+| ERP | Inconsistent `released` casing | Direct label correction |
+| ERP | Null `manufacture_date` | Mode imputation per product |
+| Historian | Mixed-case `equipment_id` | `UPPER()` |
+| Historian | Extra spaces in `timestamp` | `TRIM` + `TRY_CAST` |
+| Historian | Null `sensor_value` | Mean imputation per sensor |
+| LIMS | Mixed date formats | `TRIM` + `TRY_CAST` |
+| MES | Mixed-case `operator_id` | `UPPER()` |
+| MES | `Fail` step with no rework | Rule-based `UPDATE` |
+| QMS | Mixed-case `deviation_type`, `status` | `UPPER()` |
+| QMS | Opened after closed | Detect with `SELECT` |
+| QMS | Closed without a close date | Detect with `SELECT` |
+
+---
+
 ## 1. ERP Dataset
 
 **Table:** `test.system_integration.erp_data`
@@ -106,6 +128,7 @@ WHERE (manufacture_date IS NULL OR TRIM(manufacture_date) = '')
 
 ---
 
+
 ## 2. Historian Sensor
 
 **Table:** `test.system_integration.historian_sensor_readings`
@@ -175,6 +198,7 @@ WHERE sensor_value IS NULL
 
 ---
 
+
 ## 3. LIMS
 
 **Table:** `system_integration.lims`
@@ -190,6 +214,7 @@ WHERE test_date IS NOT NULL AND TRIM(test_date) != '';
 ```
 
 ---
+
 
 ## 4. MES
 
@@ -226,6 +251,7 @@ WHERE step_status = 'Fail' AND rework_flag = 'N';
 ```
 
 ---
+
 
 ## 5. QMS Deviation
 
