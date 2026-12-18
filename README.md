@@ -1,5 +1,5 @@
 ### <img width="32" height="27" alt="image" src="https://github.com/user-attachments/assets/2af76eca-8dbb-46ee-a0c4-ac96b4b03cef" /> Business Problem: 
-Human errors contributed significantly to production incidents, affecting operations and batch release timelines of Pharma Production.
+Human errors contribute significantly to production incidents, affecting operations and batch release timelines of Pharma Production.
 
 -------
 ###  <img width="39" height="42" alt="image" src="https://github.com/user-attachments/assets/ba7f782e-1d8d-4579-89bd-832972b880b7" /> Business Problem Solution
