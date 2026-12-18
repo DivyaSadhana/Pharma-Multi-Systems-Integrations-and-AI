@@ -76,3 +76,9 @@ WHERE sensor_value IS NULL
     'Line Vibration'
   );
 
+3. LIMS:
+i. Fix date format issue.
+UPDATE system_integration.lims
+SET test_date = TRY_CAST(TRIM(test_date) AS DATE)
+WHERE test_date IS NOT NULL AND TRIM(test_date) != '';
+
