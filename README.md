@@ -1,3 +1,6 @@
+# Synopysis of the Business Problem: Synopsis
+The US FDA continues to identify serious data integrity issues in Indian pharmaceutical manufacturing facilities. During inspections, inspectors found discarded documents related to key manufacturing processes, highlighting compliance concerns. To ensure safe medicines, drugmakers are urged to scrutinize their supply chains and monitor suppliers effectively. Additionally, human errors contributed significantly to production incidents, affecting operations and batch release timelines.
+
 -------
 
 #  <img width="39" height="42" alt="image" src="https://github.com/user-attachments/assets/ba7f782e-1d8d-4579-89bd-832972b880b7" /> Business Problem Solution
