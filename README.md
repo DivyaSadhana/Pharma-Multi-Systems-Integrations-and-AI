@@ -1,4 +1,4 @@
-### <img width="41" height="35" alt="image" src="https://github.com/user-attachments/assets/25712eb8-53d8-44dd-9494-88ae69608835" /> Business Problem: 
+### <img width="32" height="27" alt="image" src="https://github.com/user-attachments/assets/2af76eca-8dbb-46ee-a0c4-ac96b4b03cef" /> Business Problem: 
 Human errors contributed significantly to production incidents, affecting operations and batch release timelines of Pharma Production.
 
 -------
