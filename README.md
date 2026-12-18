@@ -1,6 +1,6 @@
 -------
-<img width="112" height="109" alt="image" src="https://github.com/user-attachments/assets/1b4756bc-efac-4493-a6c9-450c050a5916" />
-# Prototype to solve the Business Problem
+
+# Prototype to solve the Business Problem <img width="112" height="109" alt="image" src="https://github.com/user-attachments/assets/1b4756bc-efac-4493-a6c9-450c050a5916" />
 <img width="1907" height="1080" alt="image" src="https://github.com/user-attachments/assets/edfebce2-02e0-49e8-9466-3765430911e9" />
 
 --------
