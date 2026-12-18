@@ -56,7 +56,7 @@ Human errors contribute significantly to production incidents, affecting operati
 | QMS | Closed without a close date | Detect with `SELECT` |
 
 ---
-# 🧹 Strategies to Fix Data Quality Issues found with 'Synthetic Raw Dataset'from each Data Source System:- 
+# 🧹 Strategies to Fix Data Quality Issues with 'Synthetic Raw Dataset' generated from each Data Source System:- 
 
 ---
 
