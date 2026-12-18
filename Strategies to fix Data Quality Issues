@@ -93,4 +93,21 @@ update system_integration.mes
 set rework_flag = 'Y'
 where step_status = 'Fail' and rework_flag = 'N'
 
+5. QMS Deviation:-
+i. Convert 'Deviation Type' into uppercase to fix data format issue.
+update system_integration.qms_devation
+set deviation_type = upper(deviation_type)
+where deviation_type is not null
+
+ii. Convert 'Status' into uppercase to fix data format issue.
+update system_integration.qms_devation
+set status = upper(status)
+where status is not null
+
+iii. Fetch all records where opened_date is greater than closed_date
+select * from system_integration.qms_devation where opened_date > closed_date
+
+iv.Fetch all records where status is 'CLOSED' but closed_date is null
+select * from system_integration.qms_devation where status = 'CLOSED' and closed_date is null
+
 
