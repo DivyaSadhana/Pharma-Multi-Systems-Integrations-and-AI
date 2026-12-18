@@ -8,8 +8,6 @@ Human errors contribute significantly to production incidents, affecting operati
 
 # <img width="32" height="27" alt="image" src="https://github.com/user-attachments/assets/2af76eca-8dbb-46ee-a0c4-ac96b4b03cef" /> Pharma Multi-System Integration: ERP · LIMS · MES · Historian · QMS
 
-> Data-cleaning playbook for the synthetic pharma manufacturing dataset, written as **Databricks SQL** against the `system_integration` schema. Each section lists the issue, the logic behind the fix, and the query.
-
 ---
 
 # 📑 Contents
@@ -55,7 +53,7 @@ Human errors contribute significantly to production incidents, affecting operati
 
 ---
 # 🧹 Strategies to Fix Data Quality Issues with 'Synthetic Raw Dataset' generated from each Data Source System:- 
-
+> Data-cleaning playbook for the synthetic pharma manufacturing dataset, written as **Databricks SQL** against the `system_integration` schema. Each section lists the issue, the logic behind the fix, and the query.
 ---
 
 ## 1. ERP Dataset
