@@ -112,6 +112,22 @@ FROM system_integration.erp_data
 WHERE product_code = 'PRD-108';
 ```
 
+### 1.5 Remove Extra Spaces and Convert the Site names to upper case.
+
+> **🎯 Objective:** The trailing spaces between the site names must be removed. Then convert all the names to upper case to mantain data consistency.
+
+```UPDATE test.system_integration.erp_data
+SET site = 'Bengaluru-Site2'
+WHERE site = 'Bengaluru -Site2';
+
+UPDATE test.system_integration.erp_data
+SET site = 'Hyderabad-Site1'
+WHERE site = 'hyderabad-site1';
+
+UPDATE test.system_integration.erp_data
+SET site = upper(site)
+```
+
 **Step 2: apply the modes**
 
 ```sql
