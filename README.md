@@ -303,6 +303,16 @@ FROM system_integration.qms_devation
 WHERE status = 'CLOSED' AND closed_date IS NULL;
 ```
 
+### 5.5 Remove `Extra spaces` on `Deviation Type`
+
+> **🎯 Objective:** Trailing spaces must be removed to maintain data consistency across all the rows.
+
+```sql
+UPDATE test.system_integration.qms_devation
+SET deviation_type = TRIM(deviation_type)
+WHERE deviation_type != TRIM(deviation_type);
+```
+
 > [!NOTE]
 > Run 5.2 before 5.4, because the filter `status = 'CLOSED'` expects the uppercase value.
 
