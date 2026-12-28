@@ -127,6 +127,16 @@ WHERE site = 'hyderabad-site1';
 UPDATE test.system_integration.erp_data
 SET site = upper(site)
 ```
+### 1.6 Remove Duplicate Batch-IDs.
+```
+CREATE OR REPLACE VIEW test.default.erp_cleaned_deduped AS
+SELECT * FROM (
+  SELECT *,
+    ROW_NUMBER() OVER (PARTITION BY batch_id ORDER BY manufacture_date DESC) AS rn
+  FROM test.default.erp_cleaned
+)
+WHERE rn = 1
+```
 
 **Step 2: apply the modes**
 
