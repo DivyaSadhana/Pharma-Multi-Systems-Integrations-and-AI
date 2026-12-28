@@ -116,7 +116,8 @@ WHERE product_code = 'PRD-108';
 
 > **🎯 Objective:** The trailing spaces between the site names must be removed. Then convert all the names to upper case to mantain data consistency.
 
-```UPDATE test.system_integration.erp_data
+```sql
+UPDATE test.system_integration.erp_data
 SET site = 'Bengaluru-Site2'
 WHERE site = 'Bengaluru -Site2';
 
@@ -128,7 +129,7 @@ UPDATE test.system_integration.erp_data
 SET site = upper(site)
 ```
 ### 1.6 Remove Duplicate Batch-IDs.
-```
+```sql
 CREATE OR REPLACE VIEW test.default.erp_cleaned_deduped AS
 SELECT * FROM (
   SELECT *,
