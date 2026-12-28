@@ -7,8 +7,7 @@ Human errors contribute significantly to production incidents, affecting operati
 ## Databricks Genie Agent creation to address the Business users queries.
 > **🎯 Objective:** : Loaded the Synthetic dataset as Datawarehouse 'Tables' on Unity Catalog. Datawarehouse 'Views' were created with clean data to use as data source for Genie Agent.  
 <img width="1900" height="991" alt="image" src="https://github.com/user-attachments/assets/a0170204-1d6b-46bb-96af-2d6c28489313" />
-> 
---------
+
 
 # <img width="32" height="27" alt="image" src="https://github.com/user-attachments/assets/2af76eca-8dbb-46ee-a0c4-ac96b4b03cef" /> Pharma Multi-System Integration: ERP · LIMS · MES · Historian · QMS
 
