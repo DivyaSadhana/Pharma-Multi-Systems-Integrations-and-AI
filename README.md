@@ -139,7 +139,7 @@ SELECT * FROM (
 WHERE rn = 1
 ```
 
-**Step 2: apply the modes**
+### 1.6 Replace 'Null' values of Manufactured_Date with 'Mode' date values.
 
 ```sql
 UPDATE test.system_integration.erp_data
